@@ -1,0 +1,158 @@
+.detail-news-container {
+  max-width: 90rem;
+  margin-top: 14rem; 
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  box-sizing: border-box;
+}
+
+.detail-news-container h1 {
+  font-size: 1.75rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.meta {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.detail-news-container details ul {
+  list-style-type: none;
+}
+
+.toc {
+  background-color: #eaf3fb;
+  border: 0.1rem solid #2a4d69;
+  border-radius: 0.5rem;
+  padding: 0;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  overflow: hidden;
+}
+
+.toc summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  font-size: 1rem;
+  color: #144e9b;
+  user-select: none;
+}
+
+.toc-icon {
+  font-size: 1.25rem;
+  margin-right: 0.75rem;
+}
+
+.toc-text {
+  flex-grow: 1;
+}
+
+.toc-arrow {
+  font-size: 1.25rem;
+  transition: transform 0.3s ease;
+}
+
+/* Xoay mũi tên khi mở */
+.toc[open] .toc-arrow {
+  transform: rotate(90deg);
+}
+
+/* Danh sách trong mục lục */
+.toc ul {
+  padding: 0 1.5rem 1rem 2.5rem;
+  margin: 0;
+}
+
+.toc ul li {
+  margin-top: 0.5rem;
+  font-weight: normal;
+}
+
+.toc a {
+  color: #2a4d69;
+  text-decoration: none;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+.detail-news-container img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 2rem auto;
+  border-radius: 0.25rem;
+}
+
+.detail-news-container p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.detail-news-container ul {
+  margin-left: 1.5rem;
+}
+
+.detail-news-container ul li {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.detail-news-container h2 {
+  margin-top: 2.5rem;
+  font-size: 1.5rem;
+  color: #2a4d69;
+}
+
+.detail-news-container ol {
+  margin-left: 1.5rem;
+}
+
+.detail-news-container ol li {
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 920px) and (min-width: 768px) {
+
+  .detail-news-container {
+    margin-top: 17rem;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  
+  .detail-news-container {
+    padding: 1.25rem;
+    margin-top: 20rem;
+  }
+
+  .detail-news-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .detail-news-container h2 {
+    font-size: 1.25rem;
+  }
+
+  .toc summary {
+    font-size: 0.95rem;
+  }
+
+  .detail-news-container p,
+  li {
+    font-size: 0.95rem;
+  }
+}

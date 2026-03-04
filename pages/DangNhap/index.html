@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="/asset/component/Header/header.css">
+    <link rel="stylesheet" href="/asset/component/Footer/footer.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div id="header-container"></div>
+    <div class="login-container">
+        <h2>ĐĂNG NHẬP</h2>
+        <form class="login-form">
+            <div class="input-wrapper">
+                <div class="input-container">
+                    <label class="label-container" for="email">Email</label>
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+                <div class="input-container">
+                    <label class="label-container" for="password">Mật khẩu</label>
+                    <input type="password" id="password" placeholder="Mật khẩu" required>
+                </div>
+            </div>
+            
+
+            <a href="#" class="forgot-password">Quên mật khẩu?</a>
+
+            <button type="submit" class="login-btn" onclick="alert('Đăng kí thành công!')">Đăng nhập</button>
+
+            <p class="register-link">Chưa có tài khoản? <a href="/pages/DangKi/index.html">Đăng kí</a></p>
+        </form>
+    </div>
+    <div id="footer-container"></div> 
+    
+    
+    <script src="/asset/component/Header/header.js"></script>
+    <script src="/asset/component/Footer/footer.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

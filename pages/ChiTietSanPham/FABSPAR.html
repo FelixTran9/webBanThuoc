@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+    <link rel="icon" type="image/png" href="/asset/img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/css/splide.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="/asset/component/Header/header.css">
+    <link rel="stylesheet" href="/asset/component/Footer/footer.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+    <div class="product-container">
+        <div class="product-image">
+            <div id="main-slider" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="/asset/img/sp5.png" alt="Ảnh chính 1" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp5_1.png" alt="Ảnh chính 2" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp5_2.png" alt="Ảnh chính 3" /></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="section-title">Sản phẩm 100% chính hãng, mẫu mã có thể thay đổi theo lô hàng</p>
+            <!-- Slider thumbnail -->
+            <div id="thumbnail-slider" class="splide related-products">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="/asset/img/sp5.png" alt="Thumb 1" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp5_1.png" alt="Thumb 2" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp5_2.png" alt="Thumb 3" /></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+        <div class="product-details">
+            <h1 class="product-title">Siro Fabspar Vitamin D3 Plus K2 Drop (10ml)</h1>
+            <p class="product-code">924008 • Thương hiệu: FABSPAR </p>
+            <div class="badges">
+                <span class="badge official">CHÍNH HÃNG</span>
+                <span class="badge freeship">FREESHIP</span>
+            </div>
+            <div class="price">
+                <!-- <span class="discount">-20%</span> -->
+                <!-- <span class="old-price">65.000 đ</span> -->
+                <span class="current-price">315,000đ / Lọ</span>
+            </div>
+            <p class="price-note">Giá đã bao gồm thuế, phí vận chuyển và các chi phí khác (nếu có) sẽ được thể hiện khi
+                đặt hàng.</p>
+            <div class="rating">
+                <span class="rating-value">62.2k</span>
+                <span class="rating-count">Đã bán 8.8k</span>
+            </div>
+            <div class="product-variations-section">
+                <p>Phân loại sản phẩm</p>
+                <div class="product-variations">
+                    <button class="variation-button active">Lọ</button>
+                </div>
+            </div>
+            <div id='product-description'>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Tên sản phẩm :</p>
+                    <p class="product-description-value">Siro Fabspar Vitamin D3 Plus K2 Drop (10ml)</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Danh mục :</p>
+                    <p class="product-description-value">Thực phẩm bổ sung </p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Quy cách :</p>
+                    <p class="product-description-value">Chai 10ml</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Công dụng :</p>
+                    <p class="product-description-value">Các Fabspar trong sản phẩm giúp hấp thu canxi hiệu quả và tạo điều kiện thuận lợi cho quá trình tăng trưởng ở trẻ. </p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Tên nhà sản xuất:</p>
+                    <p class="product-description-value">Mundipharma</p>
+                </div>
+            </div>
+            <a href="https://dichvucong.dav.gov.vn/congbothuoc/index" class="view-more">Xem giấy công bố sản phẩm</a>
+            <div class="product-details-containner">
+                <h2>Mô tả sản phẩm</h2>
+                <div class="product-details">
+                    <p class="product-details-name">Thành phần:</p>
+                    <p class="product-details-value">Vitamin K2, Vitamin D3, Phụ liệu</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Cách sử dụng:</p>
+                    <p class="product-details-value">Có thể pha với sữa, nước, nước trái cây hoặc thức ăn để bé hấp thu tốt hơn.</p>
+                    <p class="product-details-value">Nhỏ vào thì cho bé dùng trực tiếp.</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Đối tượng sử dụng:</p>
+                    <p class="product-details-value">Người cần bổ sung Vitamin D3, Vitamin K2. Người kém hấp thu canxi, trẻ em đang trong giai đoạn phát triển.</p>
+                </div>
+            </div>
+        </div>
+        <div class="order-section">
+            <div class="quantity-selector">
+                <span>Số lượng</span>
+                <div class="quantity-input">
+                    <button class="quantity-button minus">-</button>
+                    <input type="number" value="1" min="1" class="quantity-number">
+                    <button class="quantity-button plus">+</button>
+                </div>
+            </div>
+            <div class="buyer-container">
+                <button class="buy-now-button">Mua ngay</button>
+                <button class="add-to-cart-button">Thêm vào giỏ</button>
+            </div>
+            <div class="delivery-options">
+                <div class="delivery-item">
+                    <i class="fa-solid fa-tablets"></i>
+                    <span>Đủ thuốc chuẩn</span>
+                </div>
+                <div class="delivery-item">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Giao hàng siêu tốc</span>
+                </div>
+                <div class="delivery-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Miễn phí vận chuyển</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button id="backToTop" title="Về đầu trang">&#8679;</button>
+    <div id="footer-container"></div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/js/splide.min.js"></script>
+    <script src="/asset/component/Header/header.js"></script>
+    <script src="/asset/component/Footer/footer.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

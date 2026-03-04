@@ -1,0 +1,102 @@
+.lab-container {
+  width: 100%;
+  max-width: 90rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 2rem auto;
+  margin-top: 14rem;
+  padding: 0 1rem;
+}
+
+/* Card style */
+.lab-card {
+  flex: 1 1 calc(25% - 1.5rem); /* Mặc định: 4 card/row */
+  min-width: 250px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Tiêu đề H5 */
+.lab-card h5 a {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #000;
+  text-decoration: none;
+}
+
+.lab-card h5 a:visited {
+  color: #0056b3;
+}
+
+/* Danh sách lab bài */
+.lab-card p {
+  margin: 0.25rem 0;
+}
+
+.lab-card p a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.lab-card p a:hover {
+  color: #ff6600;
+}
+
+.lab-card p a:visited {
+  color: #006400;
+}
+
+/* Nút "Xem chi tiết" */
+.btn_lab {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: #000;
+  text-align: center;
+  border: none;
+  border-radius: 4px;
+  display: inline-block;
+  transition: background-color 0.3s, color 0.3s;
+  text-decoration: none;
+}
+
+.btn_lab:hover {
+  background-color: #ff6600;
+  color: #fff;
+}
+
+.btn_lab:visited {
+  background-color: #004080;
+  color: #fff;
+}
+
+/* Tablet: 2 ô 1 hàng */
+@media (max-width: 920px) {
+  .lab-card {
+    flex: 1 1 calc(50% - 1.5rem);
+  }
+
+  .lab-container {
+    margin-top: 17rem;
+  }
+}
+
+/* Mobile: 1 ô 1 hàng */
+@media (max-width: 767px) {
+  .lab-card {
+    flex: 1 1 100%;
+  }
+
+  .lab-container {
+    margin-top: 20rem;
+  }
+}

@@ -1,0 +1,99 @@
+<header>
+    <div class="top-header">
+        <div class="logo">
+            <img src="/asset/img/logo.png" alt="Logo">
+        </div>
+        <div class="search-bar">
+            <div class="search-container">
+                <input id="search-input" type="text" placeholder="Tìm kiếm sản phẩm">
+                <button class="search-btn">
+                    <i class="fa fa-search"></i>
+                </button>
+            </div>
+            <div class="menu-icon">☰</div>
+        </div>
+        <div class="user-bar">
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a id="user-card" href="/pages/DangNhap/index.html">
+                <i class="fa-solid fa-circle-user"></i>
+                <p>Đăng nhập/ Đăng ký</p>
+            </a>
+        </div>
+    </div>
+
+    <nav class="nav">
+        <div class="nav-wrapper">
+            <div class="category-dropdown">
+                <button class="dropdown-toggle">
+                    <i class="fa fa-bars"></i> Danh mục sản phẩm <i class="fa fa-chevron-down"></i>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a href="/pages/LoaiThuoc/index.html">Thuốc kê đơn</a></li>
+                    <li><a href="/pages/LoaiThuoc/index2.html">Thuốc không kê đơn</a></li>
+                </ul>
+            </div>
+            <ul class="menu-bar">
+                <li><a href="/pages/TrangChu/index.html">Trang chủ</a></li>
+                <li><a href="/pages/TinTuc/index.html">Tin tức</a></li>
+                <li><a href="/pages/LienHe/index.html">Liên lạc</a></li>
+                <li><a href="/pages/GioiThieu/index.html">Giới thiệu</a></li>
+                <li><a href="/pages/LabThucHanh/index.html">Lab Thực Hành</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="cart-wrapper">
+        <div id="cart-modal" class="cart-modal">
+            <ul class="cart-items">
+                <li id="sp-1">
+                    <img src="/asset/img/spm1.png" alt="">
+                    <div class="item-info" >
+                        <p>Cao dán Salonpas Hisamitsu</p>
+                        <div class="item-info-price">
+                            <small>1</small>
+                            <small>x</small>
+                            <small class="storage-price">12.000</small>
+                            <small>đ</small>
+                        </div>
+                        
+                    </div>
+                    <button class="remove">&times;</button>
+                </li>
+                <li id="sp-2">
+                    <img src="/asset/img/sp2.png" alt="">
+                    <div class="item-info">
+                        <p>Postinor</p>
+                        <div class="item-info-price">
+                            <small>1</small>
+                            <small>x</small>
+                            <small class="storage-price">35.000</small>
+                            <small>đ</small>
+                        </div>
+                    </div>
+                    <button class="remove">&times;</button>
+                </li>
+                <li id="sp-3">
+                    <img src="/asset/img/sp3.png" alt="">
+                    <div class="item-info">
+                        <p>Smecta</p>
+                        <div class="item-info-price">
+                            <small>1</small>
+                            <small>x</small>
+                            <small class="storage-price">140.000</small>
+                            <small>đ</small>
+                        </div>
+                    </div>
+                    <button class="remove">&times;</button>
+                </li>
+            </ul>
+            <div class="cart-footer">
+                <p><strong>Tổng:</strong> 187.000 đ</p>
+                <div class="cart-actions">
+                    <a href="/pages/GioHang/index.html" class="btn">Xem Giỏ Hàng</a>
+                    <a href="#" class="btn">Thanh Toán</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</header>

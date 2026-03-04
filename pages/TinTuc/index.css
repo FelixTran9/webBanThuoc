@@ -1,0 +1,123 @@
+
+.news-wrapper {
+  display: flex;
+  padding: 1.25rem;
+  max-width: 90rem; 
+  margin: 0 auto;
+  gap: 1rem;
+  background-color: #fff;
+  flex-wrap: wrap; /* Đảm bảo không bị tràn khi thu nhỏ */
+  border-radius: 0.5rem;
+  justify-content: center;
+  margin-top: 14rem;
+}
+
+.news-container {
+  flex: 1 1 600px;
+  max-width: 800px;
+  background-color: #ffffff;
+  padding: 1rem;
+  box-sizing: border-box;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.post {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 8px;
+  padding: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.post:hover {
+  background-color: #f0f0f0;
+}
+
+.post img {
+  width: 200px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.text h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.text p {
+  margin-top: 0.5rem;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.sidebar {
+  flex: 0 0 250px;
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.sidebar h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 0.8rem;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #0077cc;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.sidebar a:hover {
+  color: #004c99;
+}
+
+/* Responsive cho màn nhỏ */
+@media (max-width: 1024px) {
+  .news-wrapper {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20rem;
+  }
+
+  .news-container {
+    width: 100%;
+  }
+
+  .sidebar {
+    width: 100%;
+    margin-top: 2rem;
+  }
+
+  .post {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .post img {
+    width: 100%;
+    height: auto;
+  }
+}

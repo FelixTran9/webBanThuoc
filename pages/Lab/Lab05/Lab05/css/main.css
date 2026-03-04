@@ -1,0 +1,64 @@
+.menu-ngang {
+    
+    margin: 0;
+    padding: 0;
+    vertical-align: middle; 
+    list-style: none;
+    display: inline-flex;
+    
+}
+
+.menu-ngang li {
+    background-color: aquamarine;
+    line-height: 30px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.menu-ngang li:hover{
+    background-color: rgb(227, 189, 37);
+}
+
+.menu-ngang li a{
+    text-decoration: none;
+}
+
+.menu-ngang li a:hover{
+    color:white;
+    font-weight: bold;
+}
+
+
+.menu-doc {
+    width: 100px;
+    list-style: none;
+    padding: 0%;
+    margin-top: 30px;
+    min-height: 30px;
+    
+}
+
+.menu-doc li {
+    width: 250px;
+    background-color: lightskyblue;
+    line-height: 30px;
+    margin-left: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    border-bottom: solid;
+}
+
+.menu-doc li:hover{
+    background-color: lightblue;
+    font-weight: bold;
+    font-style: italic;
+    
+}
+
+.menu-doc li a{
+    text-decoration: none;
+}
+
+.menu-doc li a:hover{
+    color:white;  
+}

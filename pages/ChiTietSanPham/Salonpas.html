@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+    <link rel="icon" type="image/png" href="/asset/img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/css/splide.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="/asset/component/Header/header.css">
+    <link rel="stylesheet" href="/asset/component/Footer/footer.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+    <div class="product-container">
+        <div class="product-image">
+            <div id="main-slider" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="/asset/img/spm1.png" alt="Ảnh chính 1" /></li>
+                        <li class="splide__slide"><img src="/asset/img/spm1_1.png" alt="Ảnh chính 2" /></li>
+                        <li class="splide__slide"><img src="/asset/img/spm1_2.png" alt="Ảnh chính 3" /></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="section-title">Sản phẩm 100% chính hãng, mẫu mã có thể thay đổi theo lô hàng</p>
+            <!-- Slider thumbnail -->
+            <div id="thumbnail-slider" class="splide related-products">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="/asset/img/spm1.png" alt="Thumb 1" /></li>
+                        <li class="splide__slide"><img src="/asset/img/spm1_1.png" alt="Thumb 2" /></li>
+                        <li class="splide__slide"><img src="/asset/img/spm1_2.png" alt="Thumb 3" /></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+        <div class="product-details">
+            <h1 class="product-title">Cao dán Salonpas Hisamitsu giảm đau vai, đau lưng, đau cơ (2 gói x 10 miếng)</h1>
+            <p class="product-code">00017084 • Thương hiệu: Hisamitsu</p>
+            <div class="badges">
+                <span class="badge official">CHÍNH HÃNG</span>
+                <span class="badge freeship">FREESHIP</span>
+            </div>
+            <div class="price">
+                <span class="discount">-25%</span>
+                <span class="old-price">16.000 đ</span>
+                <span class="current-price">12.000 ₫/hộp</span>
+            </div>
+            <p class="price-note">Giá đã bao gồm thuế, phí vận chuyển và các chi phí khác (nếu có) sẽ được thể hiện khi
+                đặt hàng.</p>
+            <div class="rating">
+                <span class="rating-value">62.2k</span>
+                <span class="rating-count">Đã bán 8.8k</span>
+            </div>
+            <div class="product-variations-section">
+                <p>Phân loại sản phẩm</p>
+                <div class="product-variations">
+                    <button class="variation-button active">Hộp</button>
+                </div>
+            </div>
+            <div id='product-description'>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Tên sản phẩm :</p>
+                    <p class="product-description-value">Cao dán Salonpas Hisamitsu giảm đau vai, đau lưng, đau cơ (2
+                        gói x 10 miếng)</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Danh mục :</p>
+                    <p class="product-description-value">Miếng dán giảm đau</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Quy cách :</p>
+                    <p class="product-description-value">Hộp 2 Gói x 10 Miếng</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Công dụng :</p>
+                    <p class="product-description-value">Thuốc có tác dụng làm giảm đau, kháng viêm trong các cơn đau
+                        liên quan đến đau vai, đau lưng, đau cơ, mỏi cơ, bầm tím, bong gân, căng cơ, đau đầu, đau răng.
+                    </p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Tên nhà sản xuất:</p>
+                    <p class="product-description-value">Hisamitsu</p>
+                </div>
+            </div>
+            <a href="https://dichvucong.dav.gov.vn/congbothuoc/index" class="view-more">Xem giấy công bố sản phẩm</a>
+            <div class="product-details-containner">
+                <h2>Mô tả sản phẩm</h2>
+                <div class="product-details">
+                    <p class="product-details-name">Thành phần:</p>
+                    <p class="product-details-value">Methyl salicylate, L-menthol, DL-camphor, Tocopheryl acetate</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Cách dùng :</p>
+                    <p class="product-details-value">Rửa sạch, lau khô vùng da bị đau, gỡ miếng cao dán ra khỏi tấm phim.</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Cách sử dụng:</p>
+                    <p class="product-details-value">Dùng miếng dán Salonpas dán vào chỗ bị đau không quá 3 lần trong ngày và không quá 7 ngày.
+                    </p>
+                    <p class="product-details-value">TGỡ miếng cao dán ra khỏi da sau 8 giờ dán.</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Chống chỉ định :</p>
+                    <p class="product-details-value">KKhông sử dụng: Trên vùng da tổn thương, vết thương hở, trên mắt, vùng da quanh mắt, niêm mạc, dị ứng với một trong các thành phần của thuốc.</p>
+                    <p class="product-details-value">Không dùng thuốc cho trẻ em dưới 30 tháng tuổi, trẻ em có tiền sử động kinh hoặc co giật do sốt cao.</p>
+                </div>
+            </div>
+        </div>
+        <div class="order-section">
+            <div class="quantity-selector">
+                <span>Số lượng</span>
+                <div class="quantity-input">
+                    <button class="quantity-button minus">-</button>
+                    <input type="number" value="1" min="1" class="quantity-number">
+                    <button class="quantity-button plus">+</button>
+                </div>
+            </div>
+            <div class="buyer-container">
+                <button class="buy-now-button">Mua ngay</button>
+                <button class="add-to-cart-button">Thêm vào giỏ</button>
+            </div>
+            <div class="delivery-options">
+                <div class="delivery-item">
+                    <i class="fa-solid fa-tablets"></i>
+                    <span>Đủ thuốc chuẩn</span>
+                </div>
+                <div class="delivery-item">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Giao hàng siêu tốc</span>
+                </div>
+                <div class="delivery-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Miễn phí vận chuyển</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button id="backToTop" title="Về đầu trang">&#8679;</button>
+    <div id="footer-container"></div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/js/splide.min.js"></script>
+    <script src="/asset/component/Header/header.js"></script>
+    <script src="/asset/component/Footer/footer.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

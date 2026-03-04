@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+    <link rel="icon" type="image/png" href="/asset/img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/css/splide.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="/asset/component/Header/header.css">
+    <link rel="stylesheet" href="/asset/component/Footer/footer.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+    <div class="product-container">
+        <div class="product-image">
+            <div id="main-slider" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="/asset/img/sp3.png" alt="Ảnh chính 1" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp3_1.png" alt="Ảnh chính 2" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp3_2.png" alt="Ảnh chính 3" /></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="section-title">Sản phẩm 100% chính hãng, mẫu mã có thể thay đổi theo lô hàng</p>
+            <!-- Slider thumbnail -->
+            <div id="thumbnail-slider" class="splide related-products">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide"><img src="/asset/img/sp3.png" alt="Thumb 1" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp3_1.png" alt="Thumb 2" /></li>
+                        <li class="splide__slide"><img src="/asset/img/sp3_2.png" alt="Thumb 3" /></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+        <div class="product-details">
+            <h1 class="product-title">Thuốc bột pha hỗn dịch uống Smecta vị cam điều trị tiêu chảy (30 gói x 3g)</h1>
+            <p class="product-code">00006049 • Thương hiệu: Ipsen</p>
+            <div class="badges">
+                <span class="badge official">CHÍNH HÃNG</span>
+                <span class="badge freeship">FREESHIP</span>
+            </div>
+            <div class="price">
+                <!-- <span class="discount">-20%</span> -->
+                <!-- <span class="old-price">65.000 đ</span> -->
+                <span class="current-price">140.000đ/ Hộp</span>
+            </div>
+            <p class="price-note">Giá đã bao gồm thuế, phí vận chuyển và các chi phí khác (nếu có) sẽ được thể hiện khi
+                đặt hàng.</p>
+            <div class="rating">
+                <span class="rating-value">62.2k</span>
+                <span class="rating-count">Đã bán 8.8k</span>
+            </div>
+            <div class="product-variations-section">
+                <p>Phân loại sản phẩm</p>
+                <div class="product-variations">
+                    <button class="variation-button active">Hộp</button>
+                </div>
+            </div>
+            <div id='product-description'>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Tên sản phẩm :</p>
+                    <p class="product-description-value">Thuốc bột pha hỗn dịch uống Smecta</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Danh mục :</p>
+                    <p class="product-description-value">Thuốc trị tiêu chảy</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Quy cách :</p>
+                    <p class="product-description-value">Hộp 30 Gói x 3g</p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Công dụng :</p>
+                    <p class="product-description-value">Điều trị các triệu chứng trong tiêu chảy cấp ở trẻ em trên 2 tuổi và người lớn, kết hợp với việc bổ sung nước và các chất điện giải đường uống.. </p>
+                </div>
+                <div class="product-description-containner">
+                    <p class="product-description-name">Tên nhà sản xuất:</p>
+                    <p class="product-description-value">BEAUFOUR IPSEN INDUSTRIE</p>
+                </div>
+            </div>
+            <a href="https://dichvucong.dav.gov.vn/congbothuoc/index" class="view-more">Xem giấy công bố sản phẩm</a>
+            <div class="product-details-containner">
+                <h2>Mô tả sản phẩm</h2>
+                <div class="product-details">
+                    <p class="product-details-name">Thành phần:</p>
+                    <p class="product-details-value">Diosmectite:3g</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Công dụng:</p>
+                    <p class="product-details-value">Điều trị triệu chứng các chứng đau liên quan tới rối loạn chức năng ruột ở người lớn.</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Cách sử dụng:</p>
+                    <p class="product-details-value">Trẻ em: 4 gói/ngày trong 3 ngày đầu. Sau đó 2 gói/ngày trong 4 ngày.</p>
+                    <p class="product-details-value">Trung bình 3 gói/ngày trong 7 ngày. Trên thực tế, liều hàng ngày có thể tăng gấp đôi trong những ngày đầu điều trị.</p>
+                </div>
+                <div class="product-details">
+                    <p class="product-details-name">Chống chỉ định :</p>
+                    <p class="product-details-value">Dị ứng với diosmectite hay bất kỳ thành phần nào của thuốc.</p>
+                </div>
+            </div>
+        </div>
+        <div class="order-section">
+            <div class="quantity-selector">
+                <span>Số lượng</span>
+                <div class="quantity-input">
+                    <button class="quantity-button minus">-</button>
+                    <input type="number" value="1" min="1" class="quantity-number">
+                    <button class="quantity-button plus">+</button>
+                </div>
+            </div>
+            <div class="buyer-container">
+                <button class="buy-now-button">Mua ngay</button>
+                <button class="add-to-cart-button">Thêm vào giỏ</button>
+            </div>
+            <div class="delivery-options">
+                <div class="delivery-item">
+                    <i class="fa-solid fa-tablets"></i>
+                    <span>Đủ thuốc chuẩn</span>
+                </div>
+                <div class="delivery-item">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Giao hàng siêu tốc</span>
+                </div>
+                <div class="delivery-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Miễn phí vận chuyển</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button id="backToTop" title="Về đầu trang">&#8679;</button>
+    <div id="footer-container"></div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.3/dist/js/splide.min.js"></script>
+    <script src="/asset/component/Header/header.js"></script>
+    <script src="/asset/component/Footer/footer.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

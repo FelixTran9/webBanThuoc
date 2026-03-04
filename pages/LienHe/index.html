@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Tin Tức </title>
+    <link rel="icon" type="image/png" href="/asset/img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="/asset/component/Header/header.css">
+    <link rel="stylesheet" href="/asset/component/Footer/footer.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div id="header-container"></div>
+    <!-- Code  -->
+    <div class="Contact-wrapper">
+      <div class="info-company-container">
+        <h2 class="contact-title">Thông tin công ty</h2>
+        <div class="info-company-decription">
+          <p class="info-company-title">Tên công ty</p>
+          <p>CÔNG TY TNHH THƯƠNG MẠI THIỆN TÂM MEDICAL</p>
+        </div>
+        <div class="info-company-decription">
+          <p class="info-company-title">Email:</p>
+          <p><a href="mailto:tranghuyen212004@gmail.com">tranghuyen2012004@gmail.com</a></p>
+        </div>
+        <div class="info-company-decription">
+          <p class="info-company-title">Hotline: </p>
+          <p><a href="tel: 0909148683"> 0909 148 683</a></p>
+        </div>
+      </div>
+      <section class="Contact-container">
+        <h2 class="contact-title">LIÊN HỆ</h2>
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Tên:</label>
+              <input type="text" id="name" placeholder="Tên">
+              <div class="error-message" id="name-error"></div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Số điện thoại:</label>
+              <input type="text" id="phone" placeholder="+84">
+              <div class="error-message" id="phone-error"></div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"> 
+              <label for="email">Email:</label>
+              <input type="email" id="email" placeholder="example@gmail.com">
+              <div class="error-message" id="email-error"></div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Tiêu đề:</label>
+              <input type="text" id="subject" placeholder="Tiêu đề">
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="message">Lời nhắn:</label>
+            <textarea id="message" rows="6" placeholder="Lời nhắn"></textarea>
+            <div class="error-message" id="message-error"></div>
+          </div>
+          <div class="form-submit">
+            <button type="submit">Gửi lời nhắn</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div id="footer-container"></div> 
+    
+    
+    <script src="/asset/component/Header/header.js"></script>
+    <script src="/asset/component/Footer/footer.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

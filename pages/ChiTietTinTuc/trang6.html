@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Tin Tức</title>
+    <link rel="icon" type="image/png" href="/asset/img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="/asset/component/Header/header.css">
+    <link rel="stylesheet" href="/asset/component/Footer/footer.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <div id="header-container"></div>
+
+    <div class="detail-news-container">
+        <h1>Tình hình dịch COVID-19 tại Việt Nam hiện nay</h1>
+        <div class="meta">
+            <span><strong>Sức khỏe cộng đồng</strong></span> |
+            <span>16/05/2025</span>
+        </div>
+
+        <details class="toc">
+            <summary>
+                <span class="toc-icon">☰</span>
+                <span class="toc-text">Mục lục</span>
+                <span class="toc-arrow">›</span>
+            </summary>
+            <ul>
+                <li><a href="#tinh-hinh-hien-tai">Tình hình dịch COVID-19 tại Việt Nam</a></li>
+                <li><a href="#bien-phap-phong-chong">Biện pháp phòng, chống dịch</a></li>
+            </ul>
+        </details>
+
+        <p>
+            Tính đến giữa tháng 5 năm 2025, Việt Nam ghi nhận 148 ca mắc COVID-19 rải rác tại 27 tỉnh, thành phố, không có ca tử vong. TP. Hồ Chí Minh có số ca mắc cao nhất với 34 trường hợp, tiếp theo là Hà Nội (19), Hải Phòng (21), Bắc Ninh (14), Nghệ An (17), Quảng Ninh (6), Bắc Giang (4), Bình Dương (4). 19 tỉnh, thành phố khác ghi nhận 1 đến 2 ca mắc mỗi tỉnh. :contentReference[oaicite:4]{index=4}
+        </p>
+        <p>
+            Trong 3 tuần gần đây, số ca mắc có xu hướng tăng nhẹ, trung bình khoảng 20 ca mỗi tuần. Tuy nhiên, không ghi nhận các ổ dịch tập trung và chưa có trường hợp nào chuyển nặng hoặc cần hỗ trợ hô hấp. :contentReference[oaicite:5]{index=5}
+        </p>
+
+        <img src="/asset/img/covid2.png" alt="Tình hình COVID-19 tại Việt Nam">
+
+        <h2 id="tinh-hinh-hien-tai">Tình hình dịch COVID-19 tại Việt Nam</h2>
+        <p>
+            Biến thể phụ XBB.1.16 của Omicron đã xuất hiện từ năm 2023 và đang lưu hành tại nhiều quốc gia, bao gồm Thái Lan. Tại Việt Nam, mặc dù biến thể này có khả năng lây lan nhanh chóng, nhưng chưa có bằng chứng gây triệu chứng nghiêm trọng hơn. Bộ Y tế nhận định rằng, với sự giao lưu, đi lại cao của người dân trong dịp nghỉ lễ 30/4 và 1/5, không loại trừ khả năng gia tăng các trường hợp mắc trong thời gian tới. :contentReference[oaicite:6]{index=6}
+        </p>
+
+        <h2 id="bien-phap-phong-chong">Biện pháp phòng, chống dịch</h2>
+        <p>
+            Để chủ động phòng, chống bệnh COVID-19, Bộ Y tế khuyến cáo người dân thực hiện tốt các biện pháp sau:
+        </p>
+        <ul>
+            <li>Đeo khẩu trang nơi công cộng, trên phương tiện giao thông công cộng, tại cơ sở y tế.</li>
+            <li>Hạn chế tụ tập nơi đông người nếu không cần thiết.</li>
+            <li>Rửa tay thường xuyên bằng nước sạch, xà phòng hoặc dung dịch sát khuẩn.</li>
+            <li>Tăng cường vận động, rèn luyện thể lực, dinh dưỡng hợp lý.</li>
+            <li>Khi có biểu hiện sốt, ho, khó thở thì phải đến ngay cơ sở y tế nơi gần nhất để được kiểm tra, theo dõi và xử lý kịp thời.</li>
+        </ul>
+        <p>
+            Đặc biệt, những người dân đến và về từ các nước có số ca mắc COVID-19 cao cần chủ động theo dõi tình trạng sức khỏe để phòng, chống COVID-19 cho bản thân, gia đình và người tiếp xúc gần. 
+        </p>
+    </div>
+
+    <button id="backToTop" title="Về đầu trang">&#8679;</button>
+    <div id="footer-container"></div>
+
+    <script src="/asset/component/Header/header.js"></script>
+    <script src="/asset/component/Footer/footer.js"></script>
+    <script src="index.js"></script>
+</body>
+
+
+</html>
